@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#202124">
+<title>AmaZonka Shop — Автотовари</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+:root { --ink:#202124; --muted:#73777d; --silver:#e6e8eb; --line:#d9dce0; --panel:#ffffff; --accent:#454a50; }
+body { margin:0; padding:24px 14px 36px; background:linear-gradient(145deg,#f7f8f9 0%,#e4e6e9 52%,#f5f5f6 100%); color:var(--ink); font-family:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; }
+.container { width:100%; max-width:440px; margin:0 auto; }
+.header { text-align:center; margin:0 0 22px; padding:22px 18px 18px; border:1px solid rgba(255,255,255,.9); border-radius:24px; background:linear-gradient(150deg,#fff 0%,#f0f1f3 100%); box-shadow:0 12px 32px rgba(25,29,34,.09), inset 0 1px 0 #fff; }
+.auto-emblem { width:min(100%,310px); margin:0 auto 8px; display:block; filter:drop-shadow(0 5px 5px rgba(0,0,0,.16)); animation:emblemHover 5s ease-in-out infinite; }
+@keyframes emblemHover { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-4px); } }
+.header h1 { margin:4px 0 0; font-size:clamp(25px,7vw,32px); line-height:1.12; letter-spacing:1.5px; font-weight:800; text-transform:uppercase; color:#17191c; }
+.header p { margin:8px 0 0; color:#666b71; font-size:12px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
+.card { background:var(--panel); border:1px solid #fff; border-radius:18px; padding:18px; margin:0 0 13px; box-shadow:0 7px 22px rgba(25,29,34,.065); }
+.card-title { margin-bottom:11px; font-size:16px; font-weight:800; color:#25282c; }
+.value { margin-top:5px; font-size:15px; font-weight:600; color:#30343a; overflow-wrap:anywhere; }
+.subtext { color:var(--muted); font-size:13px; line-height:1.55; }
+.btn { position:relative; display:flex; align-items:center; justify-content:center; gap:11px; width:100%; min-height:54px; padding:13px 15px; margin:11px 0; border:1px solid #c9cdd2; border-radius:14px; background:linear-gradient(145deg,#fff,#e9ebee); color:#24272b; font-family:inherit; font-size:14px; font-weight:800; letter-spacing:.25px; text-decoration:none; text-align:center; cursor:pointer; box-shadow:0 4px 10px rgba(25,29,34,.07),inset 0 1px 0 #fff; transition:transform .15s ease,box-shadow .2s ease,background .2s ease; }
+.btn:active { transform:scale(.985); }
+.btn svg { width:23px; height:23px; flex:0 0 23px; }
+.btn-text { min-width:0; text-align:left; }
+.btn-title { font-size:14px; line-height:1.3; }
+.btn-sub { margin-top:4px; color:#73777d; font-size:12px; font-weight:500; overflow-wrap:anywhere; }
+.info-btn { justify-content:flex-start; text-align:left; }
+.info-btn::before { content:""; width:4px; align-self:stretch; margin:-13px 3px -13px -15px; border-radius:14px 0 0 14px; background:linear-gradient(180deg,#777d84,#25292e); }
+.telegram-btn { background:linear-gradient(135deg,#30343a,#17191c); border-color:#17191c; color:#fff; box-shadow:0 6px 15px rgba(20,23,27,.18); }
+.telegram-btn img { width:23px; height:23px; filter:brightness(0) invert(1); }
+.phone-copy-btn { background:linear-gradient(145deg,#fdfdfd,#e8eaed); border-color:#c8ccd1; }
+.phone-copy-btn svg { color:#30343a; }
+.copied { background:linear-gradient(135deg,#3c755b,#24543e) !important; border-color:#24543e !important; color:#fff !important; box-shadow:0 5px 16px rgba(36,84,62,.22) !important; }
+.copied .btn-sub { color:rgba(255,255,255,.82) !important; }
+.footer-note { margin-top:16px; padding:14px 15px; border:1px solid #d5d8dc; border-left:4px solid #555b62; border-radius:12px; background:rgba(255,255,255,.75); color:#666b71; font-size:12px; line-height:1.55; }
+@media(max-width:380px) { body { padding:14px 10px 26px; } .header { padding:18px 12px 15px; } .auto-emblem { width:270px; } .btn { padding:12px; font-size:13px; } }
+@media(prefers-reduced-motion:reduce) { .auto-emblem { animation:none; } * { scroll-behavior:auto !important; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <svg class="auto-emblem" viewBox="0 0 520 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Автомобільний двигун з крилами">
+      <defs>
+        <linearGradient id="metal" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#c9cdd1"/><stop offset=".68" stop-color="#777d83"/><stop offset="1" stop-color="#f5f6f7"/></linearGradient>
+        <linearGradient id="darkMetal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#555b61"/><stop offset=".5" stop-color="#171a1e"/><stop offset="1" stop-color="#777d83"/></linearGradient>
+        <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#aeb3b8"/><stop offset="1" stop-color="#555b61"/></linearGradient>
+        <filter id="softShadow" x="-20%" y="-25%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="3"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <!-- left feathered wing -->
+      <g fill="url(#wing)" stroke="#25292d" stroke-width="3" stroke-linejoin="round" filter="url(#softShadow)">
+        <path d="M221 104 C169 77 111 66 27 83 C55 96 83 109 111 118 C76 116 43 119 12 134 C55 145 91 149 126 145 C91 154 65 169 42 187 C91 188 132 177 164 158 C140 177 124 196 111 216 C159 202 193 179 221 151 Z"/>
+        <path d="M299 104 C351 77 409 66 493 83 C465 96 437 109 409 118 C444 116 477 119 508 134 C465 145 429 149 394 145 C429 154 455 169 478 187 C429 188 388 177 356 158 C380 177 396 196 409 216 C361 202 327 179 299 151 Z"/>
+      </g>
+      <g fill="none" stroke="#34393e" stroke-width="3" stroke-linecap="round">
+        <path d="M220 111 C165 95 111 91 43 91 M211 125 C151 116 98 121 27 134 M205 139 C151 143 105 157 55 177 M211 151 C177 169 155 188 133 205"/>
+        <path d="M300 111 C355 95 409 91 477 91 M309 125 C369 116 422 121 493 134 M315 139 C369 143 415 157 465 177 M309 151 C343 169 365 188 387 205"/>
+        <path d="M76 101 L119 130 L91 128 M57 126 L111 145 L82 151 M87 160 L137 157 L112 177 M445 101 L401 130 L429 128 M464 126 L410 145 L439 151 M434 160 L384 157 L409 177"/>
+      </g>
+      <!-- central engine block -->
+      <g filter="url(#softShadow)" stroke="#171a1e" stroke-width="5" stroke-linejoin="round">
+        <path d="M208 82 L230 59 L290 59 L312 82 L326 119 L310 177 L287 198 L233 198 L210 177 L194 119 Z" fill="url(#metal)"/>
+        <path d="M226 59 L232 39 L288 39 L294 59" fill="url(#darkMetal)"/>
+        <path d="M238 39 L238 26 L282 26 L282 39" fill="#d9dde0"/>
+        <path d="M219 87 L301 87 L311 119 L299 160 L279 181 L241 181 L221 160 L209 119 Z" fill="url(#darkMetal)"/>
+        <path d="M229 91 L291 91 L298 113 L222 113 Z" fill="url(#metal)" stroke-width="3"/>
+        <path d="M226 143 L294 143 L286 170 L234 170 Z" fill="url(#metal)" stroke-width="3"/>
+        <circle cx="260" cy="128" r="27" fill="#16191d" stroke="#e7e9eb" stroke-width="7"/>
+        <circle cx="260" cy="128" r="13" fill="url(#metal)" stroke="#292d32" stroke-width="4"/>
+        <circle cx="224" cy="119" r="12" fill="#171a1e" stroke="#dfe2e5" stroke-width="5"/>
+        <circle cx="296" cy="119" r="12" fill="#171a1e" stroke="#dfe2e5" stroke-width="5"/>
+        <circle cx="260" cy="173" r="9" fill="#171a1e" stroke="#dfe2e5" stroke-width="4"/>
+        <path d="M231 75 L242 65 L278 65 L289 75" fill="none" stroke="#f7f8f9" stroke-width="4"/>
+        <path d="M199 104 L185 116 L194 146 M321 104 L335 116 L326 146" fill="none" stroke="#24282d" stroke-width="7"/>
+      </g>
+      <!-- small mechanical details -->
+      <g fill="none" stroke="#34393e" stroke-width="3" stroke-linecap="round">
+        <path d="M240 49 V58 M250 49 V58 M260 49 V58 M270 49 V58 M280 49 V58"/>
+        <path d="M216 101 L230 101 M290 101 L304 101 M218 158 L232 158 M288 158 L302 158"/>
+      </g>
+    </svg>
+    <h1>AmaZonka Shop</h1>
+    <p>Автотовари • Запчастини • Аксесуари</p>
+  </header>
+
+  <section class="card">
+    <div class="card-title">Реквізити для оплати</div>
+    <div class="value">ФОП Тритяк Інна Вікторівна</div>
+    <div class="subtext" style="margin-top:8px;">Скопіюйте потрібні дані для оплати</div>
+  </section>
+
+  <button class="btn info-btn" onclick="copyWithFeedback(this, 'UA143220010000026005340138803')"><div class="btn-text"><div class="btn-title">СКОПІЮВАТИ IBAN</div><div class="btn-sub">UA143220010000026005340138803</div></div></button>
+  <button class="btn info-btn" onclick="copyWithFeedback(this, '3058514449')"><div class="btn-text"><div class="btn-title">СКОПІЮВАТИ ЄДРПОУ</div><div class="btn-sub">3058514449</div></div></button>
+  <button class="btn info-btn" onclick="copyWithFeedback(this, 'ОПЛАТА ЗА ТОВАР')"><div class="btn-text"><div class="btn-title">СКОПІЮВАТИ ПРИЗНАЧЕННЯ</div><div class="btn-sub">ОПЛАТА ЗА ТОВАР</div></div></button>
+
+  <section class="card">
+    <div class="card-title">Після оплати</div>
+    <div class="subtext">Надішліть менеджеру скріншот квитанції про успішну оплату та заповніть шаблон:</div>
+    <button class="btn info-btn" onclick="copyWithFeedback(this, '👤 ПІБ:\n📍 Населений пункт:\n📦 Відділення НП:\n📱 Телефон отримувача:')">
+      <div class="btn-text"><div class="btn-title">СКОПІЮВАТИ ШАБЛОН</div><div class="btn-sub">ПІБ • Населений пункт • Відділення НП • Телефон отримувача</div></div>
+    </button>
+  </section>
+
+  <section class="card">
+    <div class="card-title">Зв’язок з магазином</div>
+    <a href="https://t.me/mg_amazonboxxx" target="_blank" rel="noopener noreferrer" class="btn telegram-btn">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram">ТЕЛЕГРАМ МЕНЕДЖЕР
+    </a>
+
+    <button class="btn phone-copy-btn" onclick="copyWithFeedback(this, '+380970340225')">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.56 3.58.56a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.19 2.46.56 3.58a1 1 0 01-.25 1.02l-2.19 2.19z"/></svg>
+      <div class="btn-text"><div class="btn-title">СКОПІЮВАТИ НОМЕР 1</div><div class="btn-sub">+380 97 034 02 25</div></div>
+    </button>
+    <button class="btn phone-copy-btn" onclick="copyWithFeedback(this, '+380XXXXXXXXX')">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.56 3.58.56a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.19 2.46.56 3.58a1 1 0 01-.25 1.02l-2.19 2.19z"/></svg>
+      <div class="btn-text"><div class="btn-title">СКОПІЮВАТИ НОМЕР 2</div><div class="btn-sub">+380 XX XXX XX XX</div></div>
+    </button>
+    <button class="btn phone-copy-btn" onclick="copyWithFeedback(this, '+380XXXXXXXXX')">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.56 3.58.56a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.19 2.46.56 3.58a1 1 0 01-.25 1.02l-2.19 2.19z"/></svg>
+      <div class="btn-text"><div class="btn-title">СКОПІЮВАТИ НОМЕР 3</div><div class="btn-sub">+380 XX XXX XX XX</div></div>
+    </button>
+
+    <a href="https://t.me/amaZonka225" target="_blank" rel="noopener noreferrer" class="btn telegram-btn">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram">ТЕЛЕГРАМ КАНАЛ
+    </a>
+  </section>
+
+  <div class="footer-note">Для користувачів TikTok: якщо кнопки «Відкрити» або «Скопіювати» не працюють, натисніть три крапки вгорі праворуч → «Відкрити в браузері».</div>
+</div>
+<script>
+function copyWithFeedback(button, text) {
+  navigator.clipboard.writeText(text);
+
+  const originalHTML = button.innerHTML;
+  button.classList.add('copied');
+  button.innerHTML = 'Скопійовано ✓';
+
+  setTimeout(() => {
+    button.innerHTML = originalHTML;
+    button.classList.remove('copied');
+  }, 1500);
+}
+</script>
+</body>
+</html>
