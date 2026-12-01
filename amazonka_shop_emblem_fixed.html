@@ -869,7 +869,7 @@ animation: amazonEmblemFloat 4s ease-in-out infinite;
 .amazon-neon-emblem svg {
 display: block;
 width: 190px;
-max-width: 72%;
+max-width: 65%;
 height: auto;
 overflow: visible;
 }
@@ -892,8 +892,7 @@ width: 165px;
 .amazon-neon-emblem {
     margin-bottom: 8px;
 }
-}
-
+  
 /* Врахування налаштування зменшення анімації */
 @media (prefers-reduced-motion: reduce) {
 .amazon-neon-emblem {
@@ -908,7 +907,7 @@ animation: none;
 <div class="container">
 
   <!-- HEADER -->
-  <div class="header">
+   <div class="header">
 
 <div class="amazon-neon-emblem" aria-label="Неонова емблема магазину з візком і покупками">
   <svg viewBox="0 0 240 170" xmlns="http://www.w3.org/2000/svg" role="img">
@@ -937,6 +936,109 @@ animation: none;
   </svg>
 </div>
 
+  <div class="header">
+
+<defs>
+  <linearGradient id="runeColor" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f3baff"/>
+    <stop offset="50%" stop-color="#a45cff"/>
+    <stop offset="100%" stop-color="#48f5df"/>
+  </linearGradient>
+
+  <filter id="runeGlow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="3" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+
+<!-- ЗОВНІШНЄ ОБЕРТОВЕ КІЛЬЦЕ -->
+<g class="rune-orbit" fill="none"
+   stroke="url(#runeColor)" filter="url(#runeGlow)">
+
+  <circle cx="70" cy="70" r="55"
+          stroke-width="1.5"/>
+
+  <circle cx="70" cy="70" r="48"
+          stroke-width="1"
+          stroke-dasharray="2 5"
+          opacity=".8"/>
+
+  <!-- Декоративні промені -->
+  <path d="
+    M70 7 V18
+    M70 122 V133
+    M7 70 H18
+    M122 70 H133
+    M25 25 L33 33
+    M107 107 L115 115
+    M115 25 L107 33
+    M33 107 L25 115"
+    stroke-width="2"/>
+</g>
+
+<!-- РУНИ ПО КОЛУ -->
+<g stroke="url(#runeColor)"
+   stroke-width="2.3"
+   stroke-linecap="round"
+   stroke-linejoin="round"
+   fill="none"
+   filter="url(#runeGlow)">
+
+  <path d="M70 20 V29 M70 20 L78 26"/>
+  <path d="M102 38 L94 46 M94 38 L102 46"/>
+  <path d="M112 70 H102 M112 70 L105 64"/>
+  <path d="M102 102 L94 94 M94 102 L102 94"/>
+  <path d="M70 120 V110 M70 120 L78 114"/>
+  <path d="M38 102 L46 94 M46 102 L38 94"/>
+  <path d="M28 70 H38 M28 70 L35 64"/>
+  <path d="M38 38 L46 46 M46 38 L38 46"/>
+</g>
+
+<!-- ВНУТРІШНЄ КОЛО -->
+<circle cx="70" cy="70" r="36"
+  fill="#15102b"
+  fill-opacity=".8"
+  stroke="url(#runeColor)"
+  stroke-width="1.5"
+  filter="url(#runeGlow)"/>
+
+<!-- ЦЕНТРАЛЬНА МАГІЧНА БІНДРУНА -->
+<g class="rune-core"
+   fill="none"
+   stroke="url(#runeColor)"
+   stroke-width="3"
+   stroke-linecap="round"
+   stroke-linejoin="round"
+   filter="url(#runeGlow)">
+
+  <path d="M70 35 V105"/>
+
+  <path d="M70 43 L48 65 L70 65 L91 43"/>
+
+  <path d="M70 65 L48 88 L70 88 L91 65"/>
+
+  <path d="M70 35 L91 56"/>
+
+  <path d="M70 105 L48 84"/>
+
+</g>
+
+<!-- ЧОТИРИ ЗІРКИ -->
+<g fill="#ffffff" filter="url(#runeGlow)">
+  <path d="M18 19 L21 27 L29 30 L21 33 L18 41 L15 33 L7 30 L15 27Z"/>
+  <path d="M120 15 L122 21 L128 23 L122 25 L120 31 L118 25 L112 23 L118 21Z"/>
+  <path d="M121 103 L124 111 L132 114 L124 117 L121 125 L118 117 L110 114 L118 111Z"/>
+  <path d="M20 103 L22 109 L28 111 L22 113 L20 119 L18 113 L12 111 L18 109Z"/>
+</g>
+
+<!-- ЦЕНТРАЛЬНА ІСКРА -->
+<circle cx="70" cy="70" r="3"
+  fill="#ffffff"
+  filter="url(#runeGlow)"/>
+  
     <h1>AmaZonka Shop</h1>
     <p>ТОПОВІ ТОВАРИ ПО ТОПОВИМ ЦІНАМ</p>
   </div>
